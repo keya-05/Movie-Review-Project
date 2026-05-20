@@ -1,4 +1,4 @@
-# Movie Review Project
+# Media Content Management System
 
 This project is a web application where users can browse movies, submit their own reviews and also watch the trailer.
 
